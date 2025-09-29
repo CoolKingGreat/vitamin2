@@ -1,0 +1,36 @@
+html {
+    font-family: "Comic Sans", "Comic Sans MS", Arial;
+}
+
+h1 {
+    font-family: Papyrus;
+    color: purple;
+}
+
+ul {
+    background-color: gray;
+    color: black;
+    margin: 0px;
+    padding: 0px;
+}
+
+li {
+    display: inline-block;
+    margin: 0px;
+    padding: 16px;
+}
+
+li:hover {
+    background-color: #AAA;
+}
+
+li a {
+    color: black;
+}
+
+footer {
+    background-color: #DDD;
+    color: #555;
+    text-align: center;
+    padding: 16px;
+}
